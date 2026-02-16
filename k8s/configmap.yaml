@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: leaderboard-service-config
+  namespace: game-services
+data:
+  DB_HOST: "postgres-leaderboard-service"
+  DB_PORT: "5432"
+  DB_NAME: "arcane_leaderboard"
+  DB_USER: "postgres"
+  ANALYTICS_SERVICE_URL: "http://analytics-service:3003"
+  CORS_ORIGIN: "http://game-service:3000"
+  NODE_ENV: "production"
+  PORT: "3005"
